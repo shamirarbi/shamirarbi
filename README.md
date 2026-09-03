@@ -1,5 +1,5 @@
 # 💫 About Me:
-👋 Hey, I'm Shamir — CSE student from Bangladesh.<br>💻 I write C and C++, mostly solving algorithmic problems and breaking things creatively.<br>🔐 Passionate about cybersecurity — ethical hacking, penetration testing, and bug bounty hunting.<br>📚 Currently learning Python, networking, and web vulnerabilities.<br>💬 "I don't have bugs, I have surprise features — and I'm coming for your servers next." — Shamir
+👋 Hey, I'm Shamir — CSE student from South Korea.<br>🎓 Global Computer Engineering student at Sejong University, Seoul.<br>💻 I write C and C++, mostly solving algorithmic problems and breaking things creatively.<br>🔐 Passionate about cybersecurity — ethical hacking, penetration testing, and bug bounty hunting.<br>📚 Currently learning Python, networking, and web vulnerabilities.<br>💬 "I don't have bugs, I have surprise features — and I'm coming for your servers next." — Shamir
 
 
 ## 🌐 Socials:
